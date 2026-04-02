@@ -1,5 +1,6 @@
 #include <stdio.h>
 int main(void) {
-    printf("Hello Engineering Students!\n");
+    int speed = 100;
+    printf("Speed = %d km/h\n", speed);
     return 0;
 }
